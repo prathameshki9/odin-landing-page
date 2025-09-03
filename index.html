@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-family-roboto">
+    <!-- Header Section -->
+    <div class="bg-dark text-light sticky top-0 right-0 z-50">
+      <div
+        class="flex flex-col sm:flex-row justify-between max-w-7xl mx-auto py-4 px-10"
+      >
+        <h1 class="text-light text-heroLogo font-bold text-center sm:text-left">
+          Header Logo
+        </h1>
+        <div class="flex gap-8 text-heroSecondary text-lightGray items-center">
+          <a href="#">header link one</a>
+          <a href="#">header link two</a>
+          <a href="#">header link three</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="bg-dark text-lightGray py-20 lg:py-38 flex justify-center">
+      <div
+        class="max-w-7xl px-10 flex gap-15 lg:gap-25 align-middle flex-col lg:flex-row"
+      >
+        <div>
+          <h1 class="text-light text-heroMain font-bold">
+            This website is awesome
+          </h1>
+          <p class="text-heroSecondary">
+            This website has some subtext that goes here under the main title.
+            It's a smaller font and the color is lower contrast.
+          </p>
+          <button
+            class="bg-accent rounded-lg px-12 py-2 mt-3 font-bold text-heroSecondary"
+          >
+            Sign Up
+          </button>
+        </div>
+        <div
+          class="bg-gray-500 sm:min-w-xl h-60 sm:h-80 lg:h-auto flex justify-center items-center"
+        >
+          this is a placeholder for an image
+        </div>
+      </div>
+    </div>
+
+    <!-- Cards Section -->
+    <div class="flex flex-col justify-center items-center pb-60">
+      <h1 class="text-infoHeader text-dark font-bold m-15">
+        Some Random Information
+      </h1>
+
+      <div class="flex gap-30 lg:gap-15 flex-wrap justify-center">
+        <div class="max-w-50 h-50 text-center">
+          <div
+            class="max-w-50 h-50 rounded-3xl border-5 border-accent mb-3"
+          ></div>
+          <p class="text-heroSecondary">
+            this is some subtext under an illustration or image
+          </p>
+        </div>
+
+        <div class="max-w-50 h-50 text-center">
+          <div
+            class="max-w-50 h-50 rounded-3xl border-5 border-accent mb-3"
+          ></div>
+          <p class="text-heroSecondary">
+            this is some subtext under an illustration or image
+          </p>
+        </div>
+
+        <div class="max-w-50 h-50 text-center">
+          <div
+            class="max-w-50 h-50 rounded-3xl border-5 border-accent mb-3"
+          ></div>
+          <p class="text-heroSecondary">
+            this is some subtext under an illustration or image
+          </p>
+        </div>
+
+        <div class="max-w-50 h-50 text-center">
+          <div
+            class="max-w-50 h-50 rounded-3xl border-5 border-accent mb-3"
+          ></div>
+          <p class="text-heroSecondary">
+            this is some subtext under an illustration or image
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Qoute Section -->
+    <div class="bg-lightGray py-32">
+      <div class="flex flex-col items-center px-10 xl:px-100">
+        <div class="max-w-7xl">
+          <p class="text-heroLogo sm:text-quote text-dark font-light">
+            This is an inspiring quote, or a testimonial from a customer. Maybe
+            it's just filling up space, or maybe people will actually read it.
+            Who knows? All I know is that it looks nice.
+          </p>
+
+          <div class="flex justify-end sm:px-10 font-bold text-heroSecondary sm:text-heroLogo">
+            <p>-Thor, God of Thunder</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sign Up Section -->
+    <div class="flex justify-center px-10">
+      <div class="bg-accent flex flex-col md:flex-row max-w-7xl h-auto my-32 py-12 text-white justify-evenly gap-10 lg:gap-30 rounded-xl px-10 lg:px-50">
+        <div>
+          <h1 class="text-heroLogo font-bold">Call to action! It's time!</h1>
+          <p class="text-heroSecondary text-lightGray">
+            Sign up for our product by clicking that button right over there!
+          </p>
+        </div>
+        <div class="flex justify-center">
+          <button
+            class="bg-accent rounded-lg px-6 md:px-12 py-2 mt-3 font-bold text-heroSecondary border-white border-3 w-auto"
+          >
+            Sign Up
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="bg-dark text-center px-10 py-12 text-heroSecondary text-lightGray">
+        Copyright © The Odin Project 2021
+    </div>
+  </body>
+</html>

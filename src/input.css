@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+    /* Colors */
+  --color-dark: #1f2937;
+  --color-light: #f9faf8;
+  --color-lightGray: #e5e7eb;
+  --color-accent: #3882f6;
+  --color-img-gray: #6d747d;
+
+  /* Font Sizes */
+  --text-heroMain: 3rem; /* 48px */
+  --text-heroLogo: 1.5rem; /* 24px */
+  --text-heroSecondary: 1.125rem; /* 18px */
+  --text-infoHeader: 2.25rem; /* 36px */
+  --text-quote: 2.25rem; /* 36px */
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-bold: 900;
+
+  /* Font Family */
+  --font-family-roboto: "Roboto";
+}
